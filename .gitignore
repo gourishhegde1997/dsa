@@ -1,0 +1,12 @@
+# Compilation binaries
+bin/
+
+# Object files
+*.o
+*.out
+
+# Editor/OS temporary files
+.DS_Store
+.vscode/
+.idea/
+*.swp
